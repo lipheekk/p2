@@ -1,7 +1,0 @@
-#cd caminho/do/projeto
-git init
-git add .
-git commit -m "Primeira versão do projeto"
-git branch -M main
-git remote add origin https://github.com/teu-utilizador/jogadores.git
-git push -u origin main
