@@ -1,0 +1,40 @@
+<!DOCTYPE html>
+<html lang="pt">
+<head>
+    <meta charset="UTF-8">
+    <title>Cadastro de Jogadores</title>
+</head>
+<body>
+
+    <h1>Cadastro de Jogadores</h1>
+
+    <form action="processamento.php" method="POST">
+
+        <label>Nome:</label><br>
+        <input type="text" name="nome" required><br><br>
+
+        <label>Nacionalidade:</label><br>
+        <input type="text" name="nacionalidade" required><br><br>
+
+        <label>Posição:</label><br>
+        <select name="posicao" required>
+            <option value="">Selecione</option>
+            <option value="Guarda-Redes">Guarda-Redes</option>
+            <option value="Defesa">Defesa</option>
+            <option value="Médio">Médio</option>
+            <option value="Avançado">Avançado</option>
+        </select><br><br>
+
+        <label >Gols:</label><br>
+        <input type="text" name="nacionalidade" required><br><br>
+
+        <button type="submit">Guardar Jogador</button>
+
+    </form>
+
+    <br>
+
+    <a href="listar.php">Ver Jogadores</a>
+
+</body>
+</html>
